@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="1" ignored="0" total="4" passed="3">
+  <reporter-output>
+    <line>
+      <![CDATA[Chrome LAunched]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed]]>
+    </line>
+    <line>
+      <![CDATA[Chrome LAunched]]>
+    </line>
+    <line>
+      <![CDATA[Logo is verified]]>
+    </line>
+    <line>
+      <![CDATA[Logo is displayed]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed]]>
+    </line>
+    <line>
+      <![CDATA[Chrome LAunched]]>
+    </line>
+    <line>
+      <![CDATA[Create customer msg is displayed]]>
+    </line>
+    <line>
+      <![CDATA[Customer "GE HealthCare" has been successfully created.]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed]]>
+    </line>
+    <line>
+      <![CDATA[Chrome LAunched]]>
+    </line>
+    <line>
+      <![CDATA[Customer has been successfully deleted.]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed]]>
+    </line>
+  </reporter-output>
+  <suite name="Suite" duration-ms="167427" started-at="2022-08-20T15:31:47Z" finished-at="2022-08-20T15:34:35Z">
+    <groups>
+    </groups>
+    <test name="Test" duration-ms="167427" started-at="2022-08-20T15:31:47Z" finished-at="2022-08-20T15:34:35Z">
+      <class name="com.actitime.scripts.LoginTest">
+        <test-method status="PASS" signature="setUp()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="setUp" is-config="true" duration-ms="53117" started-at="2022-08-20T21:01:47Z" finished-at="2022-08-20T21:02:40Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Chrome LAunched]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="FAIL" signature="InvalidLogin()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="InvalidLogin" duration-ms="16076" started-at="2022-08-20T21:02:40Z" finished-at="2022-08-20T21:02:57Z">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Username is invalid. Please try again.] but found [Username or Password is invalid. Please try again.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Username is invalid. Please try again.] but found [Username or Password is invalid. Please try again.]
+	at org.testng.Assert.fail(Assert.java:94)
+	at org.testng.Assert.failNotEquals(Assert.java:513)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:135)
+	at org.testng.Assert.assertEquals(Assert.java:116)
+	at org.testng.Assert.assertEquals(Assert.java:190)
+	at org.testng.Assert.assertEquals(Assert.java:200)
+	at com.actitime.pageObjects.LoginPage.verifyInvalidLogin(LoginPage.java:50)
+	at com.actitime.scripts.LoginTest.InvalidLogin(LoginTest.java:39)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:104)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:645)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:851)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1177)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
+	at org.testng.TestRunner.privateRun(TestRunner.java:756)
+	at org.testng.TestRunner.run(TestRunner.java:610)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:387)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:382)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:340)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:289)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1293)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1218)
+	at org.testng.TestNG.runSuites(TestNG.java:1133)
+	at org.testng.TestNG.run(TestNG.java:1104)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:132)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:236)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:81)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvalidLogin -->
+        <test-method status="PASS" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="tearDown" is-config="true" duration-ms="5923" started-at="2022-08-20T21:02:57Z" finished-at="2022-08-20T21:03:02Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=InvalidLogin status=FAILURE method=LoginTest.InvalidLogin()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="setUp()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="setUp" is-config="true" duration-ms="29272" started-at="2022-08-20T21:03:02Z" finished-at="2022-08-20T21:03:32Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Chrome LAunched]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="validLogin()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="validLogin" duration-ms="11524" started-at="2022-08-20T21:03:32Z" finished-at="2022-08-20T21:03:43Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Logo is verified]]>
+            </line>
+            <line>
+              <![CDATA[Logo is displayed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method status="PASS" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11]" name="tearDown" is-config="true" duration-ms="631" started-at="2022-08-20T21:03:43Z" finished-at="2022-08-20T21:03:44Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=LoginTest.validLogin()[pri:0, instance:com.actitime.scripts.LoginTest@482f8f11] output=Logo is verified]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.actitime.scripts.LoginTest -->
+      <class name="com.actitime.scripts.TasksTest">
+        <test-method status="PASS" signature="setUp()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="setUp" is-config="true" duration-ms="10051" started-at="2022-08-20T21:03:44Z" finished-at="2022-08-20T21:03:54Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Chrome LAunched]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="createCustomer()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="createCustomer" duration-ms="15759" started-at="2022-08-20T21:03:54Z" finished-at="2022-08-20T21:04:10Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Create customer msg is displayed]]>
+            </line>
+            <line>
+              <![CDATA[Customer "GE HealthCare" has been successfully created.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCustomer -->
+        <test-method status="PASS" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="tearDown" is-config="true" duration-ms="428" started-at="2022-08-20T21:04:10Z" finished-at="2022-08-20T21:04:10Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createCustomer status=SUCCESS method=TasksTest.createCustomer()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d] output=Create customer msg is displayed]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="setUp()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="setUp" is-config="true" duration-ms="12627" started-at="2022-08-20T21:04:10Z" finished-at="2022-08-20T21:04:23Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Chrome LAunched]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="deleteCustomer()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="deleteCustomer" duration-ms="11544" started-at="2022-08-20T21:04:23Z" depends-on-methods="com.actitime.scripts.TasksTest.createCustomer" finished-at="2022-08-20T21:04:34Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Customer has been successfully deleted.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCustomer -->
+        <test-method status="PASS" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.actitime.scripts.TasksTest@1593948d]" name="tearDown" is-config="true" duration-ms="249" started-at="2022-08-20T21:04:34Z" finished-at="2022-08-20T21:04:35Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deleteCustomer status=SUCCESS method=TasksTest.deleteCustomer()[pri:0, instance:com.actitime.scripts.TasksTest@1593948d] output=Customer has been successfully deleted.]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.actitime.scripts.TasksTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
